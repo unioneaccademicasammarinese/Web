@@ -126,3 +126,12 @@ a.chip{text-decoration:none}.dlk span small{display:block;color:var(--mut);font-
 .sr{display:flex;gap:24px;align-items:center;justify-content:center;flex-wrap:wrap;margin:12px 0 8px}.sli{display:inline-flex;align-items:center;color:var(--mut);font-weight:700;text-decoration:none}.sli img{height:34px;max-width:130px;object-fit:contain}
 .sli.e{border:1px dashed var(--line);border-radius:8px;padding:8px 20px;font-weight:600;font-size:13px}.sli.e:hover{border-color:var(--acc);color:var(--acc)}
 .spons .sm{font-size:13px}.spons .sm::after{content:" →"}
+
+#tlist{grid-template-columns:1fr;gap:18px}
+.card.bio{display:grid;grid-template-columns:150px minmax(0,1fr);column-gap:24px;align-items:start}
+.card.bio:hover{transform:none}
+.card.bio .ava{width:150px;height:150px;border-radius:14px;margin:0;grid-row:1 / span 20}
+.card.bio h3{font-size:20px;margin:0 0 8px}
+.card.bio p{margin:0 0 .75em;line-height:1.6}
+.card.bio .sb{justify-self:start}
+@media(max-width:640px){.card.bio{grid-template-columns:1fr}.card.bio .ava{width:120px;height:120px;grid-row:auto;margin-bottom:12px}}
