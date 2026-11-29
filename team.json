@@ -1,0 +1,78 @@
+[
+ {
+  "name": "Francesco Santi",
+  "photo": "assets/team/santi.jpg",
+  "bio": {
+   "it": [
+    "Dopo la laurea magistrale in Scienze e gestione della natura, ha conseguito il dottorato in Scienze della terra, della vita e dell’ambiente presso l’Università di Bologna. Nella sua attività di ricerca si occupa della distribuzione spaziale e temporale della biodiversità vegetale nelle isole del Mediterraneo, con un occhio alla conservazione di questi ecosistemi unici."
+   ],
+   "en": [
+    "After earning his master’s degree in Nature Science and Management, he completed a PhD in Earth, Life and Environmental Sciences at the University of Bologna. His research examines the spatial and temporal distribution of plant biodiversity on Mediterranean islands, with a focus on the conservation of these unique ecosystems."
+   ]
+  }
+ },
+ {
+  "name": "Giovanni Maria Zonzini",
+  "photo": "assets/team/zonzini.jpg",
+  "bio": {
+   "it": [
+    "Giovanni Maria Zonzini è dottorando in Storia all’Università di Pavia. Le sue ricerche riguardano la storia internazionale del narcotraffico e della sua repressione nel Novecento, con particolare attenzione al ruolo dell’Italia, e la storia politica di San Marino durante la Guerra fredda. È stato visiting PhD student alla Fordham University di New York. È autore di *Un piccolo golpe. La Repubblica di San Marino e la Guerra fredda (1957–1963)*, pubblicato da Carocci nel 2026. Attualmente è membro del Consiglio Grande e Generale della Repubblica di San Marino."
+   ],
+   "en": [
+    "Giovanni Maria Zonzini is a PhD candidate in History at the University of Pavia. His research focuses on the international history of drug trafficking and drug control in the twentieth century, particularly Italy’s role, and on the political history of San Marino during the Cold War. He was a visiting PhD student at Fordham University in New York. He is the author of *Un piccolo golpe. La Repubblica di San Marino e la Guerra fredda (1957–1963)*, published by Carocci in 2026. He is currently a member of the Great and General Council of the Republic of San Marino."
+   ]
+  }
+ },
+ {
+  "name": "Francesco Moroni",
+  "photo": "assets/team/moroni.jpg",
+  "bio": {
+   "it": [
+    "Francesco Moroni è dottorando in Ingegneria Industriale all’Università di Parma. I suoi principali temi di ricerca riguardano lo studio e l’implementazione, tramite modelli simulativi, di supply chain sostenibili nel settore tessile, l’applicazione dei principi di Project Management in ambito industriale e accademico, e le analisi econometriche relative ai dazi imposti tra gli Stati Uniti e i paesi terzi nel 2025, con implicazioni manageriali per le imprese dei vari settori industriali. Dal 2024 Francesco rappresenta San Marino nel consiglio giovanile di EUSAIR, una strategia macro-regionale europea. Nel 2026 è stato visiting researcher presso UCL (University College London) e Birkbeck, University of London, e attualmente collabora con il Prof. Rodolfo Catena e il Prof. Yunus Aksoy, docenti delle rispettive università."
+   ],
+   "en": [
+    "Francesco Moroni is a PhD candidate in Industrial Engineering at the University of Parma. His main research topics are the study and implementation, through simulation models, of sustainable supply chains in the textile sector, the application of Project Management principles in industrial and academic contexts, and econometric analyses of the tariffs imposed between the U.S. and third countries in 2025, with managerial implications for firms across industrial sectors. Since 2024, Francesco has represented San Marino on the youth council of EUSAIR, a European macro-regional strategy. In 2026 he was a visiting researcher at UCL (University College London) and Birkbeck, University of London, and he is currently collaborating with Prof. Rodolfo Catena and Prof. Yunus Aksoy, faculty members at the respective universities."
+   ]
+  }
+ },
+ {
+  "name": "Lorenzo Calzolari",
+  "photo": "assets/team/calzolari.jpg",
+  "bio": {
+   "it": [
+    "Matematico di Domagnano, è al terzo anno di dottorato presso l’Université Grenoble Alpes. La sua tesi verte sui modelli statistici in spazi a dimensione infinita e sulla loro applicazione alle energie rinnovabili. Il progetto è una collaborazione tra IFPEN (che lo finanzia) e il gruppo di ricerca Inria AIRSEA di Grenoble. Prima del dottorato ha studiato all’Università di Bologna, dove ha conseguito la laurea triennale nel 2022 e la laurea magistrale nel 2024, quest’ultima con lode. Durante il secondo anno di magistrale ha avuto l’opportunità di studiare alla Sorbonne Université di Parigi."
+   ],
+   "en": [
+    "A mathematician from Domagnano, he is currently in the third year of his PhD at Université Grenoble Alpes. His thesis focuses on statistical models over infinite-dimensional spaces and their application to renewable energy. The project is a collaboration between IFPEN (which provides the funding) and the Inria AIRSEA research team in Grenoble. Before his doctorate, he studied at the University of Bologna, earning his BSc in 2022 and his MSc in 2024, the latter cum laude. In the second year of his Master’s, he had the opportunity to study at Sorbonne Université in Paris."
+   ]
+  }
+ },
+ {
+  "name": "Martina Zafferani",
+  "photo": "assets/team/zafferani.jpg",
+  "bio": {
+   "it": [
+    "Martina Zafferani, Ph.D., ha conseguito una laurea in Biochimica con indirizzo in Fisica presso l’Albion College e un dottorato di ricerca in Chimica presso la Duke University, dove ha utilizzato il machine learning per progettare farmaci diretti contro l’RNA e ha co-diretto un gruppo di ricerca che ha sviluppato il primo antivirale mirato all’RNA contro il SARS-CoV-2.",
+    "In Pfizer ha guidato programmi di medicinali a RNA, dalla ricerca iniziale fino alla produzione e alla preparazione per la sperimentazione sull’uomo. In Flagship Pioneering ha contribuito ad avviare e far crescere tre aziende che sviluppano terapie a base di DNA e RNA per vaccini e oncologia, con particolare attenzione al rilascio di questi farmaci negli organi e nelle cellule giusti dell’organismo. Il suo lavoro attuale si concentra sull’accompagnare farmaci sperimentali attraverso le sperimentazioni cliniche fino all’approvazione regolatoria.",
+    "È autrice di undici pubblicazioni sottoposte a revisione paritaria ed è inventrice in sette domande di brevetto."
+   ],
+   "en": [
+    "Martina Zafferani, Ph.D., holds a B.A. in Biochemistry with concentration in Physics from Albion College and a Ph.D. in Chemistry from Duke University, where she used machine learning to design drugs that target RNA and co-led a research team that developed the first RNA-targeted antiviral against SARS-CoV-2.",
+    "At Pfizer she led RNA medicine programs from early research through manufacturing and preparation for human trials. At Flagship Pioneering she helped start and scale three companies developing DNA- and RNA-based therapies for vaccines and oncology, with a focus on delivering these medicines to the right organs/cells in the body. Her current work focuses on guiding experimental drugs through clinical trials and toward regulatory approval.",
+    "She is the author of eleven peer-reviewed publications and is named on seven patent filings."
+   ]
+  }
+ },
+ {
+  "name": "Marco Terenzi",
+  "photo": "assets/team/terenzi.jpg",
+  "bio": {
+   "it": [
+    "Marco Terenzi è Lead Consultant nel settore energia e infrastrutture, con esperienza in due diligence, business plan, modelli finanziari e scenari energetici a supporto di operazioni di M&A, project financing e asset development per fondi, utility e operatori industriali. Ha conseguito il Dottorato di Ricerca in Ingegneria Gestionale al Politecnico di Milano con una ricerca sui capital project per la transizione Net Zero, con un periodo da visiting researcher all’Alliance Manchester Business School. I suoi lavori sono pubblicati su riviste internazionali come *Project Management Journal* e *Applied Energy*."
+   ],
+   "en": [
+    "Marco Terenzi is a Lead Consultant in energy and infrastructure, with experience in due diligence, business plans, financial models and energy scenarios supporting M&A, project financing and asset development for funds, utilities and industrial players. He holds a PhD in Management Engineering from Politecnico di Milano, where his research focused on capital projects for the Net Zero transition, and was a visiting researcher at Alliance Manchester Business School. His work has been published in international journals including *Project Management Journal* and *Applied Energy*."
+   ]
+  }
+ }
+]
