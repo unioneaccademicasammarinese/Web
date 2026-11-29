@@ -1,202 +1,279 @@
 [
  {
   "name": "Lorenzo Calzolari",
-  "city": "Grenoble",
-  "continent": "europe",
-  "lat": 45.19,
-  "lon": 5.72,
+  "categoria": "Socio",
   "role": {
    "it": "Presidente",
    "en": "President"
   },
-  "categoria": "Socio"
+  "city": {
+   "it": "Parigi",
+   "en": "Paris"
+  },
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "continent": "europe"
  },
  {
   "name": "Francesco Moroni",
-  "city": "Londra",
-  "continent": "europe",
-  "lat": 51.51,
-  "lon": -0.13,
+  "categoria": "Socio",
   "role": {
    "it": "Segretario",
    "en": "Secretary"
   },
-  "categoria": "Socio"
+  "city": {
+   "it": "Londra",
+   "en": "London"
+  },
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "continent": "europe"
  },
  {
   "name": "Giovanni Maria Zonzini",
-  "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
+  "categoria": "Socio",
   "role": {
-   "it": "Vice-presidente",
-   "en": "Vice-president"
+   "it": "Vice Presidente",
+   "en": "Vice President"
   },
-  "categoria": "Socio"
+  "city": "San Marino",
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
  },
  {
   "name": "Francesco Santi",
-  "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
+  "categoria": "Socio",
   "role": {
    "it": "Tesoriere",
    "en": "Treasurer"
   },
-  "categoria": "Socio"
+  "city": "San Marino",
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
  },
  {
   "name": "Martina Zafferani",
-  "city": "Boston",
-  "continent": "north-america",
-  "lat": 42.36,
-  "lon": -71.06,
+  "categoria": "Socio",
   "role": {
    "it": "Consigliere",
    "en": "Board member"
   },
-  "categoria": "Socio"
+  "city": "Boston",
+  "lat": 42.3601,
+  "lon": -71.0589,
+  "continent": "north_america"
  },
  {
   "name": "Marco Terenzi",
-  "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
+  "categoria": "Socio",
   "role": {
    "it": "Consigliere",
    "en": "Board member"
   },
-  "categoria": "Socio"
+  "city": "San Marino",
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
  },
  {
   "name": "Marco Muscioni",
+  "categoria": "Socio",
   "city": "Bologna",
-  "continent": "europe",
-  "lat": 44.49,
-  "lon": 11.34,
-  "categoria": "Socio"
+  "lat": 44.4949,
+  "lon": 11.3426,
+  "continent": "europe"
  },
  {
   "name": "Elena Giovannini",
-  "city": "Austria",
-  "continent": "europe",
-  "lat": 47.5,
-  "lon": 14.5,
-  "categoria": "Socio"
+  "categoria": "Socio",
+  "city": {
+   "it": "Vienna",
+   "en": "Vienna"
+  },
+  "lat": 48.2082,
+  "lon": 16.3738,
+  "continent": "europe"
  },
  {
   "name": "Giuseppe Giardi",
+  "categoria": "Socio",
   "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
-  "categoria": "Socio"
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
  },
  {
   "name": "Davide Venturini",
-  "city": "Svizzera",
-  "continent": "europe",
-  "lat": 46.8,
-  "lon": 8.2,
-  "categoria": "Socio"
+  "categoria": "Socio",
+  "city": {
+   "it": "Zurigo",
+   "en": "Zurich"
+  },
+  "lat": 47.3769,
+  "lon": 8.5417,
+  "continent": "europe"
  },
  {
   "name": "Paolo Rondelli",
+  "categoria": "Socio",
   "city": "Australia",
-  "continent": "oceania",
-  "lat": -25.3,
-  "lon": 133.8,
-  "categoria": "Socio"
+  "lat": -25.2744,
+  "lon": 133.7751,
+  "continent": "oceania"
  },
  {
   "name": "Irene Mazza",
-  "city": "Londra",
-  "continent": "europe",
-  "lat": 51.51,
-  "lon": -0.13,
-  "categoria": "Socio"
+  "categoria": "Socio",
+  "city": {
+   "it": "Londra",
+   "en": "London"
+  },
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "continent": "europe"
  },
  {
   "name": "Pietro Grassi",
-  "city": "Milano",
-  "continent": "europe",
-  "lat": 45.46,
+  "categoria": "Socio",
+  "city": {
+   "it": "Milano",
+   "en": "Milan"
+  },
+  "lat": 45.4642,
   "lon": 9.19,
-  "categoria": "Socio"
+  "continent": "europe"
  },
  {
   "name": "Walter Donini",
+  "categoria": "Socio",
   "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
-  "categoria": "Socio"
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
  },
  {
   "name": "Arianna Serra",
-  "city": "Gerusalemme",
-  "continent": "asia",
-  "lat": 31.77,
-  "lon": 35.21,
-  "categoria": "Socio"
+  "categoria": "Socio",
+  "city": "San Marino",
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
  },
  {
   "name": "Nicola Renzi",
+  "categoria": "Socio",
   "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
-  "categoria": "Socio"
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
  },
  {
   "name": "Erica Fabbri",
-  "city": "Torino",
-  "continent": "europe",
-  "lat": 45.07,
-  "lon": 7.69,
-  "categoria": "Socio"
+  "categoria": "Socio",
+  "city": {
+   "it": "Torino",
+   "en": "Turin"
+  },
+  "lat": 45.0703,
+  "lon": 7.6869,
+  "continent": "europe"
  },
  {
   "name": "Andrea Muratori",
-  "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
   "categoria": "Socio"
  },
  {
   "name": "Giovanni Amati",
+  "categoria": "Socio",
   "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
-  "categoria": "Socio"
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
  },
  {
   "name": "Marco Molari",
-  "city": "San Marino",
-  "continent": "europe",
-  "lat": 43.94,
-  "lon": 12.45,
-  "categoria": "Socio"
+  "categoria": "Socio",
+  "city": {
+   "it": "Basilea",
+   "en": "Basel"
+  },
+  "lat": 47.5596,
+  "lon": 7.5886,
+  "continent": "europe"
  },
  {
   "name": "Jacopo Taddei",
+  "categoria": "Socio",
   "city": "Madrid",
-  "continent": "europe",
-  "lat": 40.42,
-  "lon": -3.7,
-  "categoria": "Socio"
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "continent": "europe"
  },
  {
   "name": "Chiara Giardi",
+  "categoria": "Socio",
   "city": "Lucca",
-  "continent": "europe",
-  "lat": 43.84,
-  "lon": 10.5,
-  "categoria": "Socio"
+  "lat": 43.8429,
+  "lon": 10.5027,
+  "continent": "europe"
+ },
+ {
+  "name": "Lorenzo Moraccini",
+  "categoria": "Sostenitore",
+  "city": {
+   "it": "Germania",
+   "en": "Germany"
+  },
+  "lat": 51.1657,
+  "lon": 10.4515,
+  "continent": "europe"
+ },
+ {
+  "name": "Matteo Puerini",
+  "categoria": "Sostenitore",
+  "city": "San Marino",
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
+ },
+ {
+  "name": "Renzo Moroni",
+  "categoria": "Sostenitore",
+  "city": "San Marino",
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
+ },
+ {
+  "name": "Cristina Fiorini",
+  "categoria": "Sostenitore",
+  "city": "San Marino",
+  "lat": 43.9424,
+  "lon": 12.4578,
+  "continent": "europe"
+ },
+ {
+  "name": "Alessandra Giardi",
+  "categoria": "Sostenitore",
+  "city": {
+   "it": "Venezia",
+   "en": "Venice"
+  },
+  "lat": 45.4408,
+  "lon": 12.3155,
+  "continent": "europe"
+ },
+ {
+  "name": "Lorenzo Rossi",
+  "categoria": "Sostenitore",
+  "city": {
+   "it": "Londra",
+   "en": "London"
+  },
+  "lat": 51.5074,
+  "lon": -0.1278,
+  "continent": "europe"
  }
 ]
