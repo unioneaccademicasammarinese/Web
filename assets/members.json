@@ -182,7 +182,11 @@
  },
  {
   "name": "Andrea Muratori",
-  "categoria": "Socio"
+  "categoria": "Socio",
+  "city": "Bologna",
+  "lat": 44.4949,
+  "lon": 11.3426,
+  "continent": "europe"
  },
  {
   "name": "Giovanni Amati",

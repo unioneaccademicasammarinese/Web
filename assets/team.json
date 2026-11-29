@@ -1,18 +1,26 @@
 [
  {
-  "name": "Francesco Santi",
-  "photo": "assets/team/santi.jpeg",
+  "name": "Lorenzo Calzolari",
+  "role": {
+   "it": "Presidente",
+   "en": "President"
+  },
+  "photo": "assets/team/calzolari.jpeg",
   "bio": {
    "it": [
-    "Dopo la laurea magistrale in Scienze e gestione della natura, ha conseguito il dottorato in Scienze della terra, della vita e dell’ambiente presso l’Università di Bologna. Nella sua attività di ricerca si occupa della distribuzione spaziale e temporale della biodiversità vegetale nelle isole del Mediterraneo, con un occhio alla conservazione di questi ecosistemi unici."
+    "Matematico di Domagnano, è al terzo anno di dottorato presso l’Université Grenoble Alpes. La sua tesi verte sui modelli statistici in spazi a dimensione infinita e sulla loro applicazione alle energie rinnovabili. Il progetto è una collaborazione tra IFPEN (che lo finanzia) e il gruppo di ricerca Inria AIRSEA di Grenoble. Prima del dottorato ha studiato all’Università di Bologna, dove ha conseguito la laurea triennale nel 2022 e la laurea magistrale nel 2024, quest’ultima con lode. Durante il secondo anno di magistrale ha avuto l’opportunità di studiare alla Sorbonne Université di Parigi."
    ],
    "en": [
-    "After earning his master’s degree in Nature Science and Management, he completed a PhD in Earth, Life and Environmental Sciences at the University of Bologna. His research examines the spatial and temporal distribution of plant biodiversity on Mediterranean islands, with a focus on the conservation of these unique ecosystems."
+    "A mathematician from Domagnano, he is currently in the third year of his PhD at Université Grenoble Alpes. His thesis focuses on statistical models over infinite-dimensional spaces and their application to renewable energy. The project is a collaboration between IFPEN (which provides the funding) and the Inria AIRSEA research team in Grenoble. Before his doctorate, he studied at the University of Bologna, earning his BSc in 2022 and his MSc in 2024, the latter cum laude. In the second year of his Master’s, he had the opportunity to study at Sorbonne Université in Paris."
    ]
   }
  },
  {
   "name": "Giovanni Maria Zonzini",
+  "role": {
+   "it": "Vice Presidente",
+   "en": "Vice President"
+  },
   "photo": "assets/team/zonzini.jpeg",
   "bio": {
    "it": [
@@ -25,6 +33,10 @@
  },
  {
   "name": "Francesco Moroni",
+  "role": {
+   "it": "Segretario",
+   "en": "Secretary"
+  },
   "photo": "assets/team/moroni.jpeg",
   "bio": {
    "it": [
@@ -36,19 +48,27 @@
   }
  },
  {
-  "name": "Lorenzo Calzolari",
-  "photo": "assets/team/calzolari.jpeg",
+  "name": "Francesco Santi",
+  "role": {
+   "it": "Tesoriere",
+   "en": "Treasurer"
+  },
+  "photo": "assets/team/santi.jpeg",
   "bio": {
    "it": [
-    "Matematico di Domagnano, è al terzo anno di dottorato presso l’Université Grenoble Alpes. La sua tesi verte sui modelli statistici in spazi a dimensione infinita e sulla loro applicazione alle energie rinnovabili. Il progetto è una collaborazione tra IFPEN (che lo finanzia) e il gruppo di ricerca Inria AIRSEA di Grenoble. Prima del dottorato ha studiato all’Università di Bologna, dove ha conseguito la laurea triennale nel 2022 e la laurea magistrale nel 2024, quest’ultima con lode. Durante il secondo anno di magistrale ha avuto l’opportunità di studiare alla Sorbonne Université di Parigi."
+    "Dopo la laurea magistrale in Scienze e gestione della natura, ha conseguito il dottorato in Scienze della terra, della vita e dell’ambiente presso l’Università di Bologna. Nella sua attività di ricerca si occupa della distribuzione spaziale e temporale della biodiversità vegetale nelle isole del Mediterraneo, con un occhio alla conservazione di questi ecosistemi unici."
    ],
    "en": [
-    "A mathematician from Domagnano, he is currently in the third year of his PhD at Université Grenoble Alpes. His thesis focuses on statistical models over infinite-dimensional spaces and their application to renewable energy. The project is a collaboration between IFPEN (which provides the funding) and the Inria AIRSEA research team in Grenoble. Before his doctorate, he studied at the University of Bologna, earning his BSc in 2022 and his MSc in 2024, the latter cum laude. In the second year of his Master’s, he had the opportunity to study at Sorbonne Université in Paris."
+    "After earning his master’s degree in Nature Science and Management, he completed a PhD in Earth, Life and Environmental Sciences at the University of Bologna. His research examines the spatial and temporal distribution of plant biodiversity on Mediterranean islands, with a focus on the conservation of these unique ecosystems."
    ]
   }
  },
  {
   "name": "Martina Zafferani",
+  "role": {
+   "it": "Consigliere",
+   "en": "Board member"
+  },
   "photo": "assets/team/zafferani.jpeg",
   "bio": {
    "it": [
@@ -65,6 +85,10 @@
  },
  {
   "name": "Marco Terenzi",
+  "role": {
+   "it": "Consigliere",
+   "en": "Board member"
+  },
   "photo": "assets/team/terenzi.jpeg",
   "bio": {
    "it": [

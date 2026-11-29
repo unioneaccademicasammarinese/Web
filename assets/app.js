@@ -2,7 +2,7 @@
 var SOCIAL={eurodoc:"https://eurodoc.net",instagram:"",linkedin:""}; // paste the full profile URLs here, e.g. "https://www.instagram.com/yourprofile/"; empty ones stay hidden
 var SHOW_SPONSOR_PAGE=false; // set to true to show the Sponsor page in the menu
 var SPONSOR_URL="mailto:unioneaccademicasammarinese@gmail.com?subject=Sponsorizzazione%20UAS"; // or a link to a donation / sponsorship page
-var ENDPOINT="https://formsubmit.co/ajax/unioneaccademicasammarinese@gmail.com";
+var ENDPOINT="https://formsubmit.co/ajax/unioneaccademicasammarinese@gmail.com";var CENSUS="Sammarinese all'estero (censimento)";
 var T={
 it:{pw1:"Perché UAS",pw2:"San Marino e i suoi cittadini rischiano di rimanere ai margini di numerose opportunità di studio e ricerca. Le sue dimensioni e l’esclusione dall’Unione Europea rendono il processo di ricerca di opportunità ancora più complesso e, nel frattempo, le competenze dei suoi ricercatori e accademici faticano a trovare un’adeguata spendibilità. UAS nasce con l’obiettivo di superare questi limiti: rappresentare la comunità accademica e scientifica sammarinese, dentro e fuori dal Paese, favorire il collegamento con la rete europea Eurodoc e sostenere sia chi intraprende un percorso di formazione o ricerca all’estero, sia chi desidera rientrare. L’obiettivo è contribuire a portare a San Marino nuove opportunità, competenze e risorse per lo sviluppo della ricerca.",sk:"Con il sostegno di",nh:"Home",pj:"Progetti",sp:"Sponsor",pjh:"Progetti",pjl:"Le iniziative di UAS, in un solo posto.",cmh:"Comunità all’estero",cmp:"Iniziative con i sammarinesi nel mondo: incontri, censimento e opportunità.",prh:"Presentazioni",prp:"Le presentazioni di UAS, da consultare e condividere.",cih:"Bando CIUP",cip:"Qui pubblicheremo tutte le informazioni sul bando CIUP.",emt:"Contenuti in arrivo.",sph:"Sponsor",spl:"Chi sostiene la ricerca sammarinese.",sph2:"Diventa sponsor",spp:"Sostieni UAS e dai visibilità al tuo marchio tra i ricercatori e gli accademici di San Marino e del mondo. Scrivici per conoscere le formule di sponsorizzazione.",spc:"Scrivici per sponsorizzare",sph3:"Il tuo logo qui",xtm:"Il Comitato Direttivo sarà presentato a breve.",q1t:"Chi siamo",q1p:"Associazione senza fini di lucro dei ricercatori e degli accademici di San Marino. Membro di Eurodoc.",q2t:"Cosa facciamo",q2p:"Rappresentanza, rete europea, supporto a chi studia fuori e al rientro dei talenti.",q3t:"Come connetterti",q3p:"Compila il modulo o scrivici: ti rispondiamo con le informazioni sull’adesione.",more:"Scopri di più →",nvh:"Novità e documenti",xml:"Elenco dei soci",skip:"Vai al contenuto",n1:"Chi siamo",n2:"Percorso",n3:"Unisciti",n4:"Contatti",n5:"All’estero",n6:"News",nt:"Ultime notizie.",nm:"Leggi di più",n7:"Team",n8:"Domande più frequenti",xev:"Prossimi eventi",xall:"Tutti",xdh:"Documenti",xdt:"Statuto, moduli e materiali.",xth:"Chi guida UAS",xtt:"Comitato Direttivo",xmh:"Comunità",xmt:"Ricercatori e accademici sammarinesi. Compaiono solo i membri che hanno dato il consenso.",xph:"In collaborazione con",
 xs_eurodoc:"Visita la community Eurodoc",xs_instagram:"Seguici su Instagram",xs_linkedin:"Seguici su LinkedIn",
@@ -35,9 +35,9 @@ t1:"Fondazione ufficiale",t2:"Deposito dello statuto",t3:"Incontro con le scuole
 gh:"Immagini",gt:"UAS in azione.",
 abh:"Sei sammarinese e studi o lavori nella ricerca all’estero?",abp:"Vogliamo censire le esperienze della comunità sammarinese nel mondo, comprese quelle di chi è nato e cresciuto fuori da San Marino.",abc:"Aiutaci a raccogliere dati: compila il questionario del censimento",
 jh:"Una sola richiesta per entrare nella rete.",jp:"Compila il modulo: ti risponderemo con le informazioni sull’adesione. Preferisci la carta? Scarica il modulo.",dl:"Scarica il modulo di adesione",
-fn:"Nome e cognome",fe:"Email",fm:"Messaggio (facoltativo)",r1:"Socia/Socio",r2:"Sostenitrice/Sostenitore",r3:"Sammarinese all’estero (censimento)",/*r4:"Giovane UAS",*/nl:"Desidero ricevere gli aggiornamenti via email",
+fn:"Nome e cognome",fe:"Email",fm:"Messaggio (facoltativo)",r0:"Seleziona il ruolo",r1:"Socia/Socio",r2:"Sostenitrice/Sostenitore",r3:"Sammarinese all’estero (censimento)",/*r4:"Giovane UAS",*/nl:"Desidero ricevere gli aggiornamenti via email",
 ok:"Ho preso visione di statuto e regolamento e acconsento al trattamento dei miei dati ai soli fini associativi.",send:"Invia richiesta",
-sending:"Invio in corso…",done:"Grazie! Richiesta inviata: controlla la tua email.",err:"Invio non riuscito. Scrivici a unioneaccademicasammarinese@gmail.com.",inv:"Compila nome, email corretta e consenso.",copied:"Copiato",
+sending:"Invio in corso…",done:"Grazie! Richiesta inviata: controlla la tua email.",err:"Invio non riuscito. Scrivici a unioneaccademicasammarinese@gmail.com.",inv:"Compila nome, email corretta, ruolo e consenso.",copied:"Copiato",
 pv:"Privacy",pvt:"I dati inseriti nel modulo sono usati solo per gestire la richiesta di adesione e le comunicazioni dell’associazione, ai sensi della normativa sammarinese. Il sito non usa cookie di profilazione."},
 en:{pw1:"Why UAS",pw2:"San Marino and its citizens risk being left on the margins of many study and research opportunities. Its small size and exclusion from the European Union make the search for opportunities even more complex, while the skills of its researchers and academics struggle to find adequate outlets. UAS was founded to overcome these limitations: to represent San Marino’s academic and scientific community, at home and abroad; to foster links with the European network Eurodoc; and to support both those pursuing study or research abroad and those who wish to return. Our aim is to help bring new opportunities, skills and resources to San Marino for the development of research.",sk:"With the support of",nh:"Home",pj:"Projects",sp:"Sponsors",pjh:"Projects",pjl:"UAS initiatives, in one place.",cmh:"Communities abroad",cmp:"Initiatives with Sammarinese around the world: meetings, mapping and opportunities.",prh:"Presentations",prp:"UAS presentations to browse and share.",cih:"CIUP call",cip:"We will publish all the information about the CIUP call here.",emt:"Coming soon.",sph:"Sponsors",spl:"Who supports Sammarinese research.",sph2:"Become a sponsor",spp:"Support UAS and give your brand visibility among the researchers and academics of San Marino and worldwide. Write to us to learn about the sponsorship options.",spc:"Write to us to sponsor",sph3:"Your logo here",xtm:"The Executive Committee will be introduced soon.",q1t:"Who we are",q1p:"Non-profit association of the researchers and academics of San Marino. Member of Eurodoc.",q2t:"What we do",q2p:"Representation, a European network, support for those studying abroad and for returning talent.",q3t:"How to connect",q3p:"Fill in the form or write to us: we reply with membership information.",more:"Learn more →",nvh:"News and documents",xml:"Members list",skip:"Skip to content",n1:"About",n2:"Journey",n3:"Join",n4:"Contact",n5:"Abroad",n6:"News",nt:"Latest news.",nm:"Read more",n7:"Team",n8:"FAQ",xev:"Upcoming events",xall:"All",xdh:"Documents",xdt:"Statute, forms and materials.",xth:"Who leads UAS",xtt:"Executive Committee",xmh:"Community",xmt:"Sammarinese researchers and academics. Only members who gave consent are listed.",xph:"In collaboration with",
 xs_eurodoc:"Visit the Eurodoc community",xs_instagram:"Follow us on Instagram",xs_linkedin:"Follow us on LinkedIn",
@@ -70,9 +70,9 @@ t1:"Official foundation",t2:"Statutes filed",t3:"Meeting with high schools",t4:"
 gh:"Gallery",gt:"UAS in action.",
 abh:"Sammarinese and studying or researching abroad?",abp:"We want to map the experiences of the Sammarinese community worldwide, including those born and raised outside San Marino.",abc:"Help us gather data: fill in the census questionnaire",
 jh:"One request to join the network.",jp:"Fill in the form and we will reply with membership information. Prefer paper? Download the form.",dl:"Download the membership form",
-fn:"Full name",fe:"Email",fm:"Message (optional)",r1:"Member",r2:"Supporter",r3:"Sammarinese abroad (census)",/*r4:"Young UAS",*/nl:"I would like to receive updates by email",
+fn:"Full name",fe:"Email",fm:"Message (optional)",r0:"Select your role",r1:"Member",r2:"Supporter",r3:"Sammarinese abroad (census)",/*r4:"Young UAS",*/nl:"I would like to receive updates by email",
 ok:"I have read the statute and rules and consent to my data being processed for association purposes only.",send:"Send request",
-sending:"Sending…",done:"Thank you! Request sent: check your email.",err:"Sending failed. Please write to unioneaccademicasammarinese@gmail.com.",inv:"Please enter your name, a valid email and consent.",copied:"Copied",
+sending:"Sending…",done:"Thank you! Request sent: check your email.",err:"Sending failed. Please write to unioneaccademicasammarinese@gmail.com.",inv:"Please enter your name, a valid email, your role and consent.",copied:"Copied",
 pv:"Privacy",pvt:"Data entered in the form is used only to handle membership requests and association communications, under San Marino law. This site uses no tracking cookies."}};
 var L="it",$=function(i){return document.getElementById(i)||document.createElement(i==="gl"?"canvas":"div")};
 function setL(l){L=l;document.documentElement.lang=l;
@@ -119,8 +119,8 @@ var CONT={europe:[50,15],asia:[35,95],africa:[5,20],north_america:[45,-100],sout
 var GLOBE_CATS=["Socio"]; // categories shown on the globe: add "Sostenitore" to include supporters
 function ML(){return (D.members||[]).filter(function(m){return GLOBE_CATS.indexOf(m.categoria||"Socio")>=0})}
 function PL(m){return (m.places&&m.places.length)?m.places:[{city:m.city,lat:m.lat,lon:m.lon,continent:m.continent}]}
-function MP(){var o=[];ML().forEach(function(m,i){PL(m).forEach(function(p){if(typeof p.lat==="number"&&typeof p.lon==="number")o.push(Object.assign({},m,{city:p.city,lat:p.lat,lon:p.lon,continent:p.continent||m.continent,_i:i}))})});return o}
-function CT(m){return PL(m).map(function(p){return p.city}).filter(Boolean).join(" · ")}
+function MP(){var o=[];ML().forEach(function(m,i){PL(m).forEach(function(p){if(typeof p.lat==="number"&&typeof p.lon==="number")o.push(Object.assign({},m,{city:lc(p.city),lat:p.lat,lon:p.lon,continent:p.continent||m.continent,_i:i}))})});return o}
+function CT(m){return PL(m).map(function(p){return lc(p.city)}).filter(Boolean).join(" · ")}
 function CN(p,m){return (p.continent||m.continent||"").replace("-","_")}
 var GL={lam:10,phi:23,tgt:null,sel:"",land:[],pts:[],drag:null,vis:true,tip:null,col:{},n:0};
 var RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -176,16 +176,18 @@ var r=(sel?18+pu:10)+n*1.2;var gr=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,r);g
 cx.globalAlpha=sel?.75:.3;cx.fillStyle=gr;cx.beginPath();cx.arc(p.x,p.y,r,0,7);cx.fill();
 cx.globalAlpha=sel?1:.5;cx.fillStyle=C["--acc"];cx.beginPath();cx.arc(p.x,p.y,(big?5:3.5)+n*.35,0,7);cx.fill();cx.globalAlpha=1;
 GL.pts.push({ms:ms,x:p.x,y:p.y})})}
+function CC(ms){var o=[],ix={};ms.forEach(function(m){var k=m.city||"";if(!(k in ix)){ix[k]=o.length;o.push([k,[]])}o[ix[k]][1].push(m)});return o}
 function hit(e){var b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,best=null,bd=18;
 GL.pts.forEach(function(p){var d=Math.hypot(p.x-x,p.y-y);if(d<bd){bd=d;best=p}});
-var tp=$("tip");GL.tip=best;if(best){tp.textContent="";var ms=best.ms;if(ms.length===1){tp.appendChild(E("b","",ms[0].name));tp.appendChild(E("small","",[lc(ms[0].role),ms[0].city].filter(Boolean).join(" · ")))}else{tp.appendChild(E("b","",ms[0].city+" · "+ms.length));ms.slice(0,6).forEach(function(x){tp.appendChild(E("small","",x.name+(x.role?" ("+lc(x.role)+")":"")))});if(ms.length>6)tp.appendChild(E("small","","+"+(ms.length-6)))}tp.style.left=best.x+"px";tp.style.top=best.y+"px";tp.classList.add("on")}else tp.classList.remove("on")}
+if(best){var nr=GL.pts.filter(function(p){return Math.hypot(p.x-best.x,p.y-best.y)<10});if(nr.length>1){nr.sort(function(a,b){return b.ms.length-a.ms.length});best={x:best.x,y:best.y,ms:[].concat.apply([],nr.map(function(p){return p.ms}))}}}
+var tp=$("tip");GL.tip=best;if(best){tp.textContent="";var ms=best.ms,cs=CC(ms);if(cs.length>1){tp.appendChild(E("b","",cs.map(function(k){return k[0]}).join(" · ")));cs.forEach(function(k){tp.appendChild(E("small","",k[0]+": "+(k[1].length>2?k[1][0].name+" +"+(k[1].length-1):k[1].map(function(x){return x.name}).join(", "))))})}else if(ms.length===1){tp.appendChild(E("b","",ms[0].name));tp.appendChild(E("small","",[lc(ms[0].role),ms[0].city].filter(Boolean).join(" · ")))}else{tp.appendChild(E("b","",ms[0].city+" · "+ms.length));ms.slice(0,6).forEach(function(x){tp.appendChild(E("small","",x.name+(x.role?" ("+lc(x.role)+")":"")))});if(ms.length>6)tp.appendChild(E("small","","+"+(ms.length-6)))}tp.style.left=best.x+"px";tp.style.top=best.y+"px";tp.classList.add("on")}else tp.classList.remove("on")}
 cv.onpointerdown=function(e){GL.drag={x:e.clientX,y:e.clientY};GL.tgt=null;hit(e);GL.down={x:e.clientX,y:e.clientY,g:GL.tip?GL.tip.ms:null};cv.setPointerCapture(e.pointerId)};
 cv.onpointermove=function(e){if(GL.drag){GL.vx=-(e.clientX-GL.drag.x)*.4;GL.lam+=GL.vx;GL.phi=Math.max(-75,Math.min(75,GL.phi+(e.clientY-GL.drag.y)*.4));GL.drag={x:e.clientX,y:e.clientY};GL.tip=null;$("tip").classList.remove("on")}else hit(e)};
 cv.onpointerup=function(e){if(GL.down&&Math.hypot(e.clientX-GL.down.x,e.clientY-GL.down.y)<6){GL.pin=GL.down.g;renderPin()}GL.drag=null;GL.down=null};cv.onpointerleave=function(){GL.drag=null;GL.tip=null;$("tip").classList.remove("on")};
 requestAnimationFrame(draw);
 function renderPin(){var p=$("pin"),g=GL.pin;p.hidden=!g;if(!g)return;p.textContent="";
-if(g.length>1)p.appendChild(E("h3","",g[0].city+" · "+g.length));
-g.forEach(function(m){var d=E("div");d.style.marginBottom="12px";d.appendChild(E("b","",m.name));d.appendChild(E("p","",[lc(m.role),g.length>1?"":m.city].filter(Boolean).join(" · ")));var b=E("button","btn s",T[L].xcb);b.type="button";b.onclick=function(){openC(m)};d.appendChild(b);p.appendChild(d)})}
+var mc=CC(g).length>1;if(g.length>1)p.appendChild(E("h3","",CC(g).map(function(k){return k[0]}).join(" · ")+" · "+g.length));
+g.forEach(function(m){var d=E("div");d.style.marginBottom="12px";d.appendChild(E("b","",m.name));d.appendChild(E("p","",[lc(m.role),g.length>1&&!mc?"":m.city].filter(Boolean).join(" · ")));var b=E("button","btn s",T[L].xcb);b.type="button";b.onclick=function(){openC(m)};d.appendChild(b);p.appendChild(d)})}
 // contact relay: the visitor writes to UAS, UAS forwards to the member (member email is never on the site)
 var CM=null;
 function openC(m){CM=m;$("ctt").textContent=T[L].xcb+" · "+m.name;$("cs").textContent="";$("cdlg").showModal()}
@@ -193,7 +195,7 @@ $("cx").onclick=function(){$("cdlg").close()};
 $("cf").onsubmit=function(ev){ev.preventDefault();var s=$("cs");
 if(!$("cnm").value.trim()||!/^\S+@\S+\.\S+$/.test($("cem").value)||!$("cms").value.trim()||!$("cck").checked){s.textContent=T[L].inv;return}
 s.textContent=T[L].sending;
-var d={name:$("cnm").value,email:$("cem").value,motivo:$("crs").value,messaggio:$("cms").value,destinatario:CM.name,citta_destinatario:CM.city||"",lingua:L,_honey:$("chp").value,
+var d={name:$("cnm").value,email:$("cem").value,motivo:$("crs").value,messaggio:$("cms").value,destinatario:CM.name,citta_destinatario:CT(CM),lingua:L,_honey:$("chp").value,
 _subject:"Messaggio per "+CM.name+" (UAS)",_template:"table",_captcha:"false",
 _autoresponse:L==="it"?"Grazie! Abbiamo ricevuto il tuo messaggio e lo inoltreremo a "+CM.name+". La persona decide se risponderti; per tutela della privacy non condividiamo i suoi contatti. Unione Accademica Sammarinese":"Thank you! We received your message and will forward it to "+CM.name+". The person decides whether to reply; to protect their privacy we do not share their contact details. Unione Accademica Sammarinese"};
 fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)})
@@ -213,7 +215,7 @@ $("top-btn").onclick=function(){scrollTo({top:0})};
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
 // preselect role from census button
-document.querySelectorAll("[data-role]").forEach(function(a){a.onclick=function(){$("rl").selectedIndex=2;$("mp").checked=true;$("mpf").hidden=false}});
+document.querySelectorAll("[data-role]").forEach(function(a){a.onclick=function(){$("rl").value=CENSUS;$("mp").checked=true;$("mpf").hidden=false}});
 $("mp").onchange=function(){$("mpf").hidden=!this.checked};
 // copy email
 $("copy").onclick=function(){var b=this;try{navigator.clipboard.writeText($("mail").textContent);b.textContent="✓";b.title=T[L].copied;setTimeout(function(){b.textContent="⧉"},1500)}catch(e){}};
@@ -228,7 +230,7 @@ box.hidden=!box.children.length})}
 renderSocial();
 // form
 $("f").onsubmit=function(ev){ev.preventDefault();var m=$("msg");
-if(!$("nm").value.trim()||!/^\S+@\S+\.\S+$/.test($("em").value)||!$("ok").checked||($("mp").checked&&!$("ct").value.trim())){m.textContent=T[L].inv;return}
+if(!$("nm").value.trim()||!$("rl").value||!/^\S+@\S+\.\S+$/.test($("em").value)||!$("ok").checked||($("mp").checked&&!$("ct").value.trim())){m.textContent=T[L].inv;return}
 m.textContent=T[L].sending;
 var d={name:$("nm").value,email:$("em").value,role:$("rl").value,message:$("ms").value,newsletter:$("nl").checked?"sì":"no",city:$("ct").value,mappa:$("mp").checked?"sì":"no",lingua:L,_honey:document.querySelector(".hp").value,
 _subject:"Nuova richiesta UAS – "+$("rl").value,_template:"table",_captcha:"false",
@@ -239,7 +241,7 @@ fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:
 
 // multi-page helpers
 (function(){var f=location.pathname.split("/").pop()||"index.html";document.querySelectorAll("#nav a").forEach(function(a){var h=a.getAttribute("href");if(h&&h.indexOf("#")<0&&h===f)a.setAttribute("aria-current","page")})})();
-if(/[?&]map=1/.test(location.search)&&document.getElementById("rl")){$("rl").selectedIndex=2;$("mp").checked=true;$("mpf").hidden=false}
+if(/[?&]map=1/.test(location.search)&&document.getElementById("rl")){$("rl").value=CENSUS;$("mp").checked=true;$("mpf").hidden=false}
 
 function EM(b,a){if(a&&!a.length)b.appendChild(E("p","note",T[L].emt))}
 function CD(x){var c=E("div","card");if(x.date)c.appendChild(E("b","",fd(x.date)));c.appendChild(E("h3","",lc(x.title)));c.appendChild(E("p","",lc(x.text)));if(safe(x.link))c.appendChild(A(x.link,T[L].nm+" →"));return c}
