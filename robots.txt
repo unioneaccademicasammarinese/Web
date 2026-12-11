@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://unioneaccademicasammarinese.github.io/Web/sitemap.xml
